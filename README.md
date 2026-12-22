@@ -37,9 +37,11 @@ I build AI products and ship them: LLM agents, RAG pipelines and a production mo
 
 | Project | Description | Stack |
 |---|---|---|
+| [**agents-hub**](https://github.com/gregdespa/agents-hub) | My personal team of 12 AI agents sharing one knowledge graph, in a phone app. Every outbound action waits for my approval. | Mistral · FastAPI · Neo4j · MCP |
+| [**coldflow.ai**](https://github.com/kaoly-hackathon-2026/ai-native) | 4th place, Kaoly Hackathon 2026 (team of 2): turns what a repair technician says into the right invoice. [Live app](https://coldflow.murte.dev) | Next.js · TypeScript · Mistral · Voxtral |
+| [**MissTram**](https://github.com/ahead-of-time-2026/misstram-ai) | 2nd of 50 teams, Mistral AI x ClickHouse hackathon (team of 5): forecasts Paris metro and RER crowding, with agents that draft actions for operators to approve. I led the project and built the agentic part. | Mistral · ClickHouse · Langfuse · FastAPI · React |
 | **Collaborative Agentic AI** | Research project (team of 4): state-of-the-art review of multi-agent protocols, and a proof of concept where specialized LLM agents publish their capabilities (A2A Agent Cards), access tools via MCP and are coordinated by an orchestrator. | MCP · A2A · LLM agents |
 | **ShakeUp** | iOS, Android and web back-office app for event venues. Team of 5, beta with 100+ users, sold to 4 paying venues. | React Native · React · Firebase · GCP |
-| **Jarvis** | LLM-powered personal assistant around a Claude agent: dashboard, push notifications, long-term memory, RAG over personal data, tool use. | Claude · RAG · Tool use |
 
 ## Experience
 
